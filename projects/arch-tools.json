@@ -1,0 +1,17 @@
+{
+  "name": "Arch Tools",
+  "slug": "arch-tools",
+  "date": "2026-03-10",
+  "highlight": "The first API platform where AI agents pay per-call with USDC via x402 protocol. 61 production tools including AI, crypto, web scraping, and code generation.",
+  "logo": "/img/arch-tools.png",
+  "tags": ["ai", "tools", "defi", "multi-chain"],
+  "status": "live",
+  "website": "https://archtools.dev",
+  "twitter": "https://twitter.com/archtools",
+  "summary": "Arch Tools is a unified API platform with 61 production-ready tools that AI agents can pay for autonomously using USDC via the x402 protocol. Tool categories include AI text and image generation, crypto market data across 15+ chains, web scraping and search, code generation, OCR, email verification, and background removal. Supports multiple chains including Base, Polygon, Avalanche, and Solana for USDC payments. Also offers Stripe credit packs and BYOK (Bring Your Own Key) mode for traditional developers. MCP-compatible with SSE and Streamable HTTP transport for seamless integration with Claude, ChatGPT, Cursor, and other AI clients.",
+  "discord": "",
+  "docs": "https://archtools.dev/docs",
+  "github": "https://github.com/Deesmo/Arch-AI-Tools",
+  "token": "",
+  "cmc": ""
+}
